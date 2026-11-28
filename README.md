@@ -2,11 +2,35 @@
 
 **Three coding peers review one change. Only one has the floor.**
 
-`return items[0] || fallback` looks reasonable until the first item is `0`. In Bema’s offline demo, Ada proposes that line, Lin objects with a counterexample, and Ren asks for three tests. You can follow the handoffs live, then replay the exact proposal, ballots, and check behind the verdict.
+Give Bema a Git diff and choose the files to review. The terminal shows who has the floor, what changed, and how the council reached its verdict. This developer preview runs locally with a built-in review rule. Live model deliberation is still pending verification.
 
-![Four frames from Bema’s offline terminal demo. Ada hands the floor to Lin, Lin objects that zero is a valid value, and Ren checks empty, zero, and false.](evidence/bema-demo.gif)
+![Bema reviewing its own src/terminal.ts change. Ada shows the line that sets the terminal title and hands the floor to Lin.](evidence/bema-diff-review.png)
 
-## Try it
+*Bema reviewing its own rename from Quorum. The changed line keeps the old title for replay and displays BEMA in new sessions. The offline rule checks numeric fallbacks, so the final verdict on this title change was `undecided`.*
+
+## Review a diff
+
+With Git, Bash, Node.js 22.19 or newer and npm, clone Bema and install its CLI:
+
+```bash
+git clone https://github.com/cheesejaguar/bema-council.git
+cd bema-council
+BEMA_PREFIX="$PWD/.local" bash install.sh
+```
+
+For a working-tree change in an existing checkout, set the repository and file below. The file must be a modified, tracked JavaScript or TypeScript file. The diff stays in a temporary directory.
+
+```bash
+repo=/absolute/path/to/your/checkout
+file=src/retry.ts
+patch_dir=$(mktemp -d)
+git -C "$repo" diff --no-ext-diff --no-textconv --full-index HEAD -- "$file" > "$patch_dir/change.diff"
+./.local/bin/bma review --repo "$repo" --diff "$patch_dir/change.diff" --file "$file" --step
+```
+
+The current rule checks whether a fallback change loses a valid zero. Each review verifies the selected file against the diff and records its verdict for replay. [Review scope and sample fixture](docs/guides/diff-review.md) · [Upgrade and uninstall](docs/releases/packaging.md)
+
+## Try the scripted demo
 
 With **Node.js 22.19 or newer** and Git, run:
 
@@ -29,24 +53,6 @@ Verdict  adopt · firstOr.length
 Each round starts with private ballots. A peer can request the floor, address someone, object, or abstain. The scheduler waits for the ballots before choosing a speaker, so a faster response has no advantage. An objection takes priority over a handoff. If all three abstain, the floor stays open.
 
 A verdict needs two matching votes on the current proposal. The demo also requires its passing check before the council can adopt the fix. The session records the turns, votes and evidence, including decisions to defer. [Council protocol](docs/guides/council-protocol.md)
-
-## Review a diff
-
-From the checkout, install the `bma` command into a local prefix with Bash, Node and npm:
-
-```bash
-BEMA_PREFIX="$PWD/.local" bash install.sh
-```
-
-Try the read-only review on a disposable Git fixture. This example also uses Python 3.
-
-```bash
-sample=$(python3 test/review_fixture.py --path)
-./.local/bin/bma review --repo "$sample/checkout" --diff "$sample/change.diff" \
-  --file src/retry.ts --check fallback-zero --patch
-```
-
-Look for **Verdict  revise** and the file and line where the change turns a valid zero into the fallback. For your own checkout, supply its path, a saved Git-format diff, and the files you want reviewed. The current offline check covers a narrow JavaScript/TypeScript fallback pattern and can abstain. The optional patch is saved in the session for you to inspect. [Review scope and checks](docs/guides/diff-review.md) · [Upgrade and uninstall](docs/releases/packaging.md)
 
 ## Replay the decision
 
