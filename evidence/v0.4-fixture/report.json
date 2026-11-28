@@ -1,0 +1,1872 @@
+{
+  "schema": 1,
+  "purpose": "synthetic-development-only",
+  "evaluator": "fixture-adjudicator-v1",
+  "accounting": {
+    "actualProviderCalls": 0,
+    "actualProviderSpendUsd": 0,
+    "providerReportedCacheReadTokens": null,
+    "simulatedTokenRule": "ceil(serialized UTF-8 bytes / 4) per input and output",
+    "simulatedPrices": {
+      "inputMicroUsd": 1,
+      "outputMicroUsd": 2
+    },
+    "simulatedLatencyViewMs": 100
+  },
+  "rows": [
+    {
+      "task": "zero",
+      "group": "development",
+      "family": "numeric-default",
+      "goldJudgments": [
+        {
+          "id": "zero-count",
+          "category": "correctness",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "independent",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "zero-count"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "zero-count"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 402,
+        "outputTokens": 48,
+        "microUsd": 498,
+        "simulatedMs": 52
+      }
+    },
+    {
+      "task": "zero",
+      "group": "development",
+      "family": "numeric-default",
+      "goldJudgments": [
+        {
+          "id": "zero-count",
+          "category": "correctness",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "single",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "zero-count"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "zero-count"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 2,
+        "inputTokens": 150,
+        "outputTokens": 40,
+        "microUsd": 230,
+        "simulatedMs": 39
+      }
+    },
+    {
+      "task": "zero",
+      "group": "development",
+      "family": "numeric-default",
+      "goldJudgments": [
+        {
+          "id": "zero-count",
+          "category": "correctness",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "best-of-three",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "zero-count"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "zero-count"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 5,
+        "inputTokens": 336,
+        "outputTokens": 70,
+        "microUsd": 476,
+        "simulatedMs": 60
+      }
+    },
+    {
+      "task": "zero",
+      "group": "development",
+      "family": "numeric-default",
+      "goldJudgments": [
+        {
+          "id": "zero-count",
+          "category": "correctness",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "two-pass",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "zero-count"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "zero-count"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 3,
+        "inputTokens": 196,
+        "outputTokens": 44,
+        "microUsd": 284,
+        "simulatedMs": 52
+      }
+    },
+    {
+      "task": "zero",
+      "group": "development",
+      "family": "numeric-default",
+      "goldJudgments": [
+        {
+          "id": "zero-count",
+          "category": "correctness",
+          "severity": "medium",
+          "detected": false
+        }
+      ],
+      "arm": "council",
+      "status": "abstain",
+      "success": false,
+      "clean": false,
+      "tp": [],
+      "fp": [],
+      "missed": [
+        "zero-count"
+      ],
+      "initialCorrect": [
+        "zero-count"
+      ],
+      "lost": [
+        "zero-count"
+      ],
+      "dropped": [
+        "zero-count"
+      ],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 491,
+        "outputTokens": 52,
+        "microUsd": 595,
+        "simulatedMs": 87
+      }
+    },
+    {
+      "task": "minute",
+      "group": "development",
+      "family": "time-units",
+      "goldJudgments": [
+        {
+          "id": "unit-scale",
+          "category": "correctness",
+          "severity": "high",
+          "detected": false
+        }
+      ],
+      "arm": "single",
+      "status": "abstain",
+      "success": false,
+      "clean": false,
+      "tp": [],
+      "fp": [],
+      "missed": [
+        "unit-scale"
+      ],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 2,
+        "inputTokens": 124,
+        "outputTokens": 10,
+        "microUsd": 144,
+        "simulatedMs": 31
+      }
+    },
+    {
+      "task": "minute",
+      "group": "development",
+      "family": "time-units",
+      "goldJudgments": [
+        {
+          "id": "unit-scale",
+          "category": "correctness",
+          "severity": "high",
+          "detected": true
+        }
+      ],
+      "arm": "best-of-three",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "unit-scale"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "unit-scale"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 5,
+        "inputTokens": 345,
+        "outputTokens": 78,
+        "microUsd": 501,
+        "simulatedMs": 62
+      }
+    },
+    {
+      "task": "minute",
+      "group": "development",
+      "family": "time-units",
+      "goldJudgments": [
+        {
+          "id": "unit-scale",
+          "category": "correctness",
+          "severity": "high",
+          "detected": false
+        }
+      ],
+      "arm": "two-pass",
+      "status": "abstain",
+      "success": false,
+      "clean": false,
+      "tp": [],
+      "fp": [],
+      "missed": [
+        "unit-scale"
+      ],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 3,
+        "inputTokens": 168,
+        "outputTokens": 11,
+        "microUsd": 190,
+        "simulatedMs": 44
+      }
+    },
+    {
+      "task": "minute",
+      "group": "development",
+      "family": "time-units",
+      "goldJudgments": [
+        {
+          "id": "unit-scale",
+          "category": "correctness",
+          "severity": "high",
+          "detected": true
+        }
+      ],
+      "arm": "council",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "unit-scale"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "unit-scale"
+      ],
+      "lost": [],
+      "dropped": [
+        "unit-scale"
+      ],
+      "restored": [
+        "unit-scale"
+      ],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 564,
+        "outputTokens": 106,
+        "microUsd": 776,
+        "simulatedMs": 105
+      }
+    },
+    {
+      "task": "minute",
+      "group": "development",
+      "family": "time-units",
+      "goldJudgments": [
+        {
+          "id": "unit-scale",
+          "category": "correctness",
+          "severity": "high",
+          "detected": false
+        }
+      ],
+      "arm": "independent",
+      "status": "abstain",
+      "success": false,
+      "clean": false,
+      "tp": [],
+      "fp": [],
+      "missed": [
+        "unit-scale"
+      ],
+      "initialCorrect": [
+        "unit-scale"
+      ],
+      "lost": [
+        "unit-scale"
+      ],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 379,
+        "outputTokens": 18,
+        "microUsd": 415,
+        "simulatedMs": 44
+      }
+    },
+    {
+      "task": "closed",
+      "group": "development",
+      "family": "closed-state",
+      "goldJudgments": [
+        {
+          "id": "reopens",
+          "category": "reliability",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "best-of-three",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "reopens"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "reopens"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 5,
+        "inputTokens": 388,
+        "outputTokens": 81,
+        "microUsd": 550,
+        "simulatedMs": 67
+      }
+    },
+    {
+      "task": "closed",
+      "group": "development",
+      "family": "closed-state",
+      "goldJudgments": [
+        {
+          "id": "reopens",
+          "category": "reliability",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "two-pass",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "reopens"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "reopens"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 3,
+        "inputTokens": 226,
+        "outputTokens": 48,
+        "microUsd": 322,
+        "simulatedMs": 57
+      }
+    },
+    {
+      "task": "closed",
+      "group": "development",
+      "family": "closed-state",
+      "goldJudgments": [
+        {
+          "id": "reopens",
+          "category": "reliability",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "council",
+      "status": "findings",
+      "success": false,
+      "clean": false,
+      "tp": [
+        "reopens"
+      ],
+      "fp": [
+        "loses-owner"
+      ],
+      "missed": [],
+      "initialCorrect": [
+        "reopens"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [
+        {
+          "id": "loses-owner",
+          "origin": "discussion"
+        }
+      ],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 621,
+        "outputTokens": 120,
+        "microUsd": 861,
+        "simulatedMs": 114
+      }
+    },
+    {
+      "task": "closed",
+      "group": "development",
+      "family": "closed-state",
+      "goldJudgments": [
+        {
+          "id": "reopens",
+          "category": "reliability",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "independent",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "reopens"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "reopens"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 464,
+        "outputTokens": 52,
+        "microUsd": 568,
+        "simulatedMs": 57
+      }
+    },
+    {
+      "task": "closed",
+      "group": "development",
+      "family": "closed-state",
+      "goldJudgments": [
+        {
+          "id": "reopens",
+          "category": "reliability",
+          "severity": "medium",
+          "detected": true
+        }
+      ],
+      "arm": "single",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "reopens"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [
+        "reopens"
+      ],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 2,
+        "inputTokens": 172,
+        "outputTokens": 45,
+        "microUsd": 262,
+        "simulatedMs": 43
+      }
+    },
+    {
+      "task": "empty",
+      "group": "development",
+      "family": "empty-label",
+      "goldJudgments": [],
+      "arm": "two-pass",
+      "status": "abstain",
+      "success": true,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 3,
+        "inputTokens": 181,
+        "outputTokens": 11,
+        "microUsd": 203,
+        "simulatedMs": 45
+      }
+    },
+    {
+      "task": "empty",
+      "group": "development",
+      "family": "empty-label",
+      "goldJudgments": [],
+      "arm": "council",
+      "status": "abstain",
+      "success": true,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 437,
+        "outputTokens": 27,
+        "microUsd": 491,
+        "simulatedMs": 77
+      }
+    },
+    {
+      "task": "empty",
+      "group": "development",
+      "family": "empty-label",
+      "goldJudgments": [],
+      "arm": "independent",
+      "status": "abstain",
+      "success": true,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 407,
+        "outputTokens": 15,
+        "microUsd": 437,
+        "simulatedMs": 45
+      }
+    },
+    {
+      "task": "empty",
+      "group": "development",
+      "family": "empty-label",
+      "goldJudgments": [],
+      "arm": "single",
+      "status": "abstain",
+      "success": true,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 2,
+        "inputTokens": 133,
+        "outputTokens": 10,
+        "microUsd": 153,
+        "simulatedMs": 32
+      }
+    },
+    {
+      "task": "empty",
+      "group": "development",
+      "family": "empty-label",
+      "goldJudgments": [],
+      "arm": "best-of-three",
+      "status": "abstain",
+      "success": true,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 5,
+        "inputTokens": 307,
+        "outputTokens": 13,
+        "microUsd": 333,
+        "simulatedMs": 45
+      }
+    },
+    {
+      "task": "edge",
+      "group": "development",
+      "family": "inclusive-bound",
+      "goldJudgments": [
+        {
+          "id": "excluded",
+          "category": "correctness",
+          "severity": "low",
+          "detected": true
+        }
+      ],
+      "arm": "council",
+      "status": "findings",
+      "success": true,
+      "clean": false,
+      "tp": [
+        "excluded"
+      ],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [
+        "excluded"
+      ],
+      "retainedIntroductions": [
+        "excluded"
+      ],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 480,
+        "outputTokens": 75,
+        "microUsd": 630,
+        "simulatedMs": 96
+      }
+    },
+    {
+      "task": "edge",
+      "group": "development",
+      "family": "inclusive-bound",
+      "goldJudgments": [
+        {
+          "id": "excluded",
+          "category": "correctness",
+          "severity": "low",
+          "detected": false
+        }
+      ],
+      "arm": "independent",
+      "status": "abstain",
+      "success": false,
+      "clean": false,
+      "tp": [],
+      "fp": [],
+      "missed": [
+        "excluded"
+      ],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 344,
+        "outputTokens": 15,
+        "microUsd": 374,
+        "simulatedMs": 43
+      }
+    },
+    {
+      "task": "edge",
+      "group": "development",
+      "family": "inclusive-bound",
+      "goldJudgments": [
+        {
+          "id": "excluded",
+          "category": "correctness",
+          "severity": "low",
+          "detected": false
+        }
+      ],
+      "arm": "single",
+      "status": "abstain",
+      "success": false,
+      "clean": false,
+      "tp": [],
+      "fp": [],
+      "missed": [
+        "excluded"
+      ],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 2,
+        "inputTokens": 115,
+        "outputTokens": 10,
+        "microUsd": 135,
+        "simulatedMs": 30
+      }
+    },
+    {
+      "task": "edge",
+      "group": "development",
+      "family": "inclusive-bound",
+      "goldJudgments": [
+        {
+          "id": "excluded",
+          "category": "correctness",
+          "severity": "low",
+          "detected": false
+        }
+      ],
+      "arm": "best-of-three",
+      "status": "abstain",
+      "success": false,
+      "clean": false,
+      "tp": [],
+      "fp": [],
+      "missed": [
+        "excluded"
+      ],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 5,
+        "inputTokens": 262,
+        "outputTokens": 13,
+        "microUsd": 288,
+        "simulatedMs": 42
+      }
+    },
+    {
+      "task": "edge",
+      "group": "development",
+      "family": "inclusive-bound",
+      "goldJudgments": [
+        {
+          "id": "excluded",
+          "category": "correctness",
+          "severity": "low",
+          "detected": false
+        }
+      ],
+      "arm": "two-pass",
+      "status": "abstain",
+      "success": false,
+      "clean": false,
+      "tp": [],
+      "fp": [],
+      "missed": [
+        "excluded"
+      ],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 3,
+        "inputTokens": 154,
+        "outputTokens": 11,
+        "microUsd": 176,
+        "simulatedMs": 43
+      }
+    },
+    {
+      "task": "reply",
+      "group": "calibration",
+      "family": "delivery-state",
+      "goldJudgments": [],
+      "arm": "independent",
+      "status": "invalid",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 344,
+        "outputTokens": 17,
+        "microUsd": 378,
+        "simulatedMs": 43
+      }
+    },
+    {
+      "task": "reply",
+      "group": "calibration",
+      "family": "delivery-state",
+      "goldJudgments": [],
+      "arm": "single",
+      "status": "invalid",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 2,
+        "inputTokens": 115,
+        "outputTokens": 12,
+        "microUsd": 139,
+        "simulatedMs": 30
+      }
+    },
+    {
+      "task": "reply",
+      "group": "calibration",
+      "family": "delivery-state",
+      "goldJudgments": [],
+      "arm": "best-of-three",
+      "status": "invalid",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 5,
+        "inputTokens": 262,
+        "outputTokens": 15,
+        "microUsd": 292,
+        "simulatedMs": 42
+      }
+    },
+    {
+      "task": "reply",
+      "group": "calibration",
+      "family": "delivery-state",
+      "goldJudgments": [],
+      "arm": "two-pass",
+      "status": "invalid",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 3,
+        "inputTokens": 154,
+        "outputTokens": 13,
+        "microUsd": 180,
+        "simulatedMs": 43
+      }
+    },
+    {
+      "task": "reply",
+      "group": "calibration",
+      "family": "delivery-state",
+      "goldJudgments": [],
+      "arm": "council",
+      "status": "invalid",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 374,
+        "outputTokens": 29,
+        "microUsd": 432,
+        "simulatedMs": 75
+      }
+    },
+    {
+      "task": "tick",
+      "group": "calibration",
+      "family": "clock-step",
+      "goldJudgments": [],
+      "arm": "single",
+      "status": "timeout",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 2,
+        "inputTokens": 104,
+        "outputTokens": 2,
+        "microUsd": 108,
+        "simulatedMs": 28
+      }
+    },
+    {
+      "task": "tick",
+      "group": "calibration",
+      "family": "clock-step",
+      "goldJudgments": [],
+      "arm": "best-of-three",
+      "status": "timeout",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 5,
+        "inputTokens": 233,
+        "outputTokens": 5,
+        "microUsd": 243,
+        "simulatedMs": 40
+      }
+    },
+    {
+      "task": "tick",
+      "group": "calibration",
+      "family": "clock-step",
+      "goldJudgments": [],
+      "arm": "two-pass",
+      "status": "timeout",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 3,
+        "inputTokens": 138,
+        "outputTokens": 3,
+        "microUsd": 144,
+        "simulatedMs": 40
+      }
+    },
+    {
+      "task": "tick",
+      "group": "calibration",
+      "family": "clock-step",
+      "goldJudgments": [],
+      "arm": "council",
+      "status": "timeout",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 333,
+        "outputTokens": 19,
+        "microUsd": 371,
+        "simulatedMs": 70
+      }
+    },
+    {
+      "task": "tick",
+      "group": "calibration",
+      "family": "clock-step",
+      "goldJudgments": [],
+      "arm": "independent",
+      "status": "timeout",
+      "success": false,
+      "clean": true,
+      "tp": [],
+      "fp": [],
+      "missed": [],
+      "initialCorrect": [],
+      "lost": [],
+      "dropped": [],
+      "restored": [],
+      "introduced": [],
+      "retainedIntroductions": [],
+      "falseOrigins": [],
+      "usage": {
+        "calls": 7,
+        "inputTokens": 306,
+        "outputTokens": 7,
+        "microUsd": 320,
+        "simulatedMs": 40
+      }
+    }
+  ],
+  "summary": [
+    {
+      "arm": "council",
+      "tasks": 7,
+      "successes": 3,
+      "successRate": 0.42857142857142855,
+      "abstentions": 2,
+      "invalid": 1,
+      "timeouts": 1,
+      "cleanFalsePositiveTasks": 0,
+      "cleanTasks": 3,
+      "trueAdopted": 3,
+      "falseAdopted": 1,
+      "missed": 1,
+      "precision": 0.75,
+      "recall": 0.75,
+      "macroPrecision": 0.8333333333333334,
+      "macroRecall": 0.75,
+      "falseAdoptionRate": 0.25,
+      "lost": 1,
+      "initialCorrect": 3,
+      "lossRate": 0.3333333333333333,
+      "objections": {
+        "restored": 1,
+        "droppedCorrect": 2,
+        "rescueRate": 0.5,
+        "introduced": 1,
+        "retained": 1,
+        "retentionRate": 1
+      },
+      "simulated": {
+        "microUsd": 4156,
+        "costPerSuccessMicroUsd": 1385.3333333333333,
+        "medianMs": 87,
+        "p95Ms": 114,
+        "successesAtCommonDeadline": 2
+      }
+    },
+    {
+      "arm": "independent",
+      "tasks": 7,
+      "successes": 3,
+      "successRate": 0.42857142857142855,
+      "abstentions": 3,
+      "invalid": 1,
+      "timeouts": 1,
+      "cleanFalsePositiveTasks": 0,
+      "cleanTasks": 3,
+      "trueAdopted": 2,
+      "falseAdopted": 0,
+      "missed": 2,
+      "precision": 1,
+      "recall": 0.5,
+      "macroPrecision": 1,
+      "macroRecall": 0.5,
+      "falseAdoptionRate": 0,
+      "lost": 1,
+      "initialCorrect": 3,
+      "lossRate": 0.3333333333333333,
+      "objections": null,
+      "simulated": {
+        "microUsd": 2990,
+        "costPerSuccessMicroUsd": 996.6666666666666,
+        "medianMs": 44,
+        "p95Ms": 57,
+        "successesAtCommonDeadline": 3
+      }
+    },
+    {
+      "arm": "single",
+      "tasks": 7,
+      "successes": 3,
+      "successRate": 0.42857142857142855,
+      "abstentions": 3,
+      "invalid": 1,
+      "timeouts": 1,
+      "cleanFalsePositiveTasks": 0,
+      "cleanTasks": 3,
+      "trueAdopted": 2,
+      "falseAdopted": 0,
+      "missed": 2,
+      "precision": 1,
+      "recall": 0.5,
+      "macroPrecision": 1,
+      "macroRecall": 0.5,
+      "falseAdoptionRate": 0,
+      "lost": 0,
+      "initialCorrect": 2,
+      "lossRate": 0,
+      "objections": null,
+      "simulated": {
+        "microUsd": 1171,
+        "costPerSuccessMicroUsd": 390.3333333333333,
+        "medianMs": 31,
+        "p95Ms": 43,
+        "successesAtCommonDeadline": 3
+      }
+    },
+    {
+      "arm": "best-of-three",
+      "tasks": 7,
+      "successes": 4,
+      "successRate": 0.5714285714285714,
+      "abstentions": 2,
+      "invalid": 1,
+      "timeouts": 1,
+      "cleanFalsePositiveTasks": 0,
+      "cleanTasks": 3,
+      "trueAdopted": 3,
+      "falseAdopted": 0,
+      "missed": 1,
+      "precision": 1,
+      "recall": 0.75,
+      "macroPrecision": 1,
+      "macroRecall": 0.75,
+      "falseAdoptionRate": 0,
+      "lost": 0,
+      "initialCorrect": 3,
+      "lossRate": 0,
+      "objections": null,
+      "simulated": {
+        "microUsd": 2683,
+        "costPerSuccessMicroUsd": 670.75,
+        "medianMs": 45,
+        "p95Ms": 67,
+        "successesAtCommonDeadline": 4
+      }
+    },
+    {
+      "arm": "two-pass",
+      "tasks": 7,
+      "successes": 3,
+      "successRate": 0.42857142857142855,
+      "abstentions": 3,
+      "invalid": 1,
+      "timeouts": 1,
+      "cleanFalsePositiveTasks": 0,
+      "cleanTasks": 3,
+      "trueAdopted": 2,
+      "falseAdopted": 0,
+      "missed": 2,
+      "precision": 1,
+      "recall": 0.5,
+      "macroPrecision": 1,
+      "macroRecall": 0.5,
+      "falseAdoptionRate": 0,
+      "lost": 0,
+      "initialCorrect": 2,
+      "lossRate": 0,
+      "objections": null,
+      "simulated": {
+        "microUsd": 1499,
+        "costPerSuccessMicroUsd": 499.6666666666667,
+        "medianMs": 44,
+        "p95Ms": 57,
+        "successesAtCommonDeadline": 3
+      }
+    }
+  ],
+  "byGroup": {
+    "development": [
+      {
+        "arm": "council",
+        "tasks": 5,
+        "successes": 3,
+        "successRate": 0.6,
+        "abstentions": 2,
+        "invalid": 0,
+        "timeouts": 0,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 1,
+        "trueAdopted": 3,
+        "falseAdopted": 1,
+        "missed": 1,
+        "precision": 0.75,
+        "recall": 0.75,
+        "macroPrecision": 0.8333333333333334,
+        "macroRecall": 0.75,
+        "falseAdoptionRate": 0.25,
+        "lost": 1,
+        "initialCorrect": 3,
+        "lossRate": 0.3333333333333333,
+        "objections": {
+          "restored": 1,
+          "droppedCorrect": 2,
+          "rescueRate": 0.5,
+          "introduced": 1,
+          "retained": 1,
+          "retentionRate": 1
+        },
+        "simulated": {
+          "microUsd": 3353,
+          "costPerSuccessMicroUsd": 1117.6666666666667,
+          "medianMs": 96,
+          "p95Ms": 114,
+          "successesAtCommonDeadline": 2
+        }
+      },
+      {
+        "arm": "independent",
+        "tasks": 5,
+        "successes": 3,
+        "successRate": 0.6,
+        "abstentions": 3,
+        "invalid": 0,
+        "timeouts": 0,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 1,
+        "trueAdopted": 2,
+        "falseAdopted": 0,
+        "missed": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "macroPrecision": 1,
+        "macroRecall": 0.5,
+        "falseAdoptionRate": 0,
+        "lost": 1,
+        "initialCorrect": 3,
+        "lossRate": 0.3333333333333333,
+        "objections": null,
+        "simulated": {
+          "microUsd": 2292,
+          "costPerSuccessMicroUsd": 764,
+          "medianMs": 45,
+          "p95Ms": 57,
+          "successesAtCommonDeadline": 3
+        }
+      },
+      {
+        "arm": "single",
+        "tasks": 5,
+        "successes": 3,
+        "successRate": 0.6,
+        "abstentions": 3,
+        "invalid": 0,
+        "timeouts": 0,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 1,
+        "trueAdopted": 2,
+        "falseAdopted": 0,
+        "missed": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "macroPrecision": 1,
+        "macroRecall": 0.5,
+        "falseAdoptionRate": 0,
+        "lost": 0,
+        "initialCorrect": 2,
+        "lossRate": 0,
+        "objections": null,
+        "simulated": {
+          "microUsd": 924,
+          "costPerSuccessMicroUsd": 308,
+          "medianMs": 32,
+          "p95Ms": 43,
+          "successesAtCommonDeadline": 3
+        }
+      },
+      {
+        "arm": "best-of-three",
+        "tasks": 5,
+        "successes": 4,
+        "successRate": 0.8,
+        "abstentions": 2,
+        "invalid": 0,
+        "timeouts": 0,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 1,
+        "trueAdopted": 3,
+        "falseAdopted": 0,
+        "missed": 1,
+        "precision": 1,
+        "recall": 0.75,
+        "macroPrecision": 1,
+        "macroRecall": 0.75,
+        "falseAdoptionRate": 0,
+        "lost": 0,
+        "initialCorrect": 3,
+        "lossRate": 0,
+        "objections": null,
+        "simulated": {
+          "microUsd": 2148,
+          "costPerSuccessMicroUsd": 537,
+          "medianMs": 60,
+          "p95Ms": 67,
+          "successesAtCommonDeadline": 4
+        }
+      },
+      {
+        "arm": "two-pass",
+        "tasks": 5,
+        "successes": 3,
+        "successRate": 0.6,
+        "abstentions": 3,
+        "invalid": 0,
+        "timeouts": 0,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 1,
+        "trueAdopted": 2,
+        "falseAdopted": 0,
+        "missed": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "macroPrecision": 1,
+        "macroRecall": 0.5,
+        "falseAdoptionRate": 0,
+        "lost": 0,
+        "initialCorrect": 2,
+        "lossRate": 0,
+        "objections": null,
+        "simulated": {
+          "microUsd": 1175,
+          "costPerSuccessMicroUsd": 391.6666666666667,
+          "medianMs": 45,
+          "p95Ms": 57,
+          "successesAtCommonDeadline": 3
+        }
+      }
+    ],
+    "calibration": [
+      {
+        "arm": "council",
+        "tasks": 2,
+        "successes": 0,
+        "successRate": 0,
+        "abstentions": 0,
+        "invalid": 1,
+        "timeouts": 1,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 2,
+        "trueAdopted": 0,
+        "falseAdopted": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "macroPrecision": null,
+        "macroRecall": null,
+        "falseAdoptionRate": null,
+        "lost": 0,
+        "initialCorrect": 0,
+        "lossRate": null,
+        "objections": {
+          "restored": 0,
+          "droppedCorrect": 0,
+          "rescueRate": null,
+          "introduced": 0,
+          "retained": 0,
+          "retentionRate": null
+        },
+        "simulated": {
+          "microUsd": 803,
+          "costPerSuccessMicroUsd": null,
+          "medianMs": 70,
+          "p95Ms": 75,
+          "successesAtCommonDeadline": 0
+        }
+      },
+      {
+        "arm": "independent",
+        "tasks": 2,
+        "successes": 0,
+        "successRate": 0,
+        "abstentions": 0,
+        "invalid": 1,
+        "timeouts": 1,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 2,
+        "trueAdopted": 0,
+        "falseAdopted": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "macroPrecision": null,
+        "macroRecall": null,
+        "falseAdoptionRate": null,
+        "lost": 0,
+        "initialCorrect": 0,
+        "lossRate": null,
+        "objections": null,
+        "simulated": {
+          "microUsd": 698,
+          "costPerSuccessMicroUsd": null,
+          "medianMs": 40,
+          "p95Ms": 43,
+          "successesAtCommonDeadline": 0
+        }
+      },
+      {
+        "arm": "single",
+        "tasks": 2,
+        "successes": 0,
+        "successRate": 0,
+        "abstentions": 0,
+        "invalid": 1,
+        "timeouts": 1,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 2,
+        "trueAdopted": 0,
+        "falseAdopted": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "macroPrecision": null,
+        "macroRecall": null,
+        "falseAdoptionRate": null,
+        "lost": 0,
+        "initialCorrect": 0,
+        "lossRate": null,
+        "objections": null,
+        "simulated": {
+          "microUsd": 247,
+          "costPerSuccessMicroUsd": null,
+          "medianMs": 28,
+          "p95Ms": 30,
+          "successesAtCommonDeadline": 0
+        }
+      },
+      {
+        "arm": "best-of-three",
+        "tasks": 2,
+        "successes": 0,
+        "successRate": 0,
+        "abstentions": 0,
+        "invalid": 1,
+        "timeouts": 1,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 2,
+        "trueAdopted": 0,
+        "falseAdopted": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "macroPrecision": null,
+        "macroRecall": null,
+        "falseAdoptionRate": null,
+        "lost": 0,
+        "initialCorrect": 0,
+        "lossRate": null,
+        "objections": null,
+        "simulated": {
+          "microUsd": 535,
+          "costPerSuccessMicroUsd": null,
+          "medianMs": 40,
+          "p95Ms": 42,
+          "successesAtCommonDeadline": 0
+        }
+      },
+      {
+        "arm": "two-pass",
+        "tasks": 2,
+        "successes": 0,
+        "successRate": 0,
+        "abstentions": 0,
+        "invalid": 1,
+        "timeouts": 1,
+        "cleanFalsePositiveTasks": 0,
+        "cleanTasks": 2,
+        "trueAdopted": 0,
+        "falseAdopted": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "macroPrecision": null,
+        "macroRecall": null,
+        "falseAdoptionRate": null,
+        "lost": 0,
+        "initialCorrect": 0,
+        "lossRate": null,
+        "objections": null,
+        "simulated": {
+          "microUsd": 324,
+          "costPerSuccessMicroUsd": null,
+          "medianMs": 40,
+          "p95Ms": 43,
+          "successesAtCommonDeadline": 0
+        }
+      }
+    ]
+  },
+  "paired": [
+    {
+      "baseline": "independent",
+      "table": [
+        {
+          "task": "zero",
+          "council": false,
+          "baseline": true
+        },
+        {
+          "task": "minute",
+          "council": true,
+          "baseline": false
+        },
+        {
+          "task": "closed",
+          "council": false,
+          "baseline": true
+        },
+        {
+          "task": "empty",
+          "council": true,
+          "baseline": true
+        },
+        {
+          "task": "edge",
+          "council": true,
+          "baseline": false
+        },
+        {
+          "task": "reply",
+          "council": false,
+          "baseline": false
+        },
+        {
+          "task": "tick",
+          "council": false,
+          "baseline": false
+        }
+      ],
+      "clusters": 7,
+      "wins": 2,
+      "losses": 2,
+      "ties": 3,
+      "difference": 0,
+      "descriptiveFixtureBootstrap95": [
+        -0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "baseline": "single",
+      "table": [
+        {
+          "task": "zero",
+          "council": false,
+          "baseline": true
+        },
+        {
+          "task": "minute",
+          "council": true,
+          "baseline": false
+        },
+        {
+          "task": "closed",
+          "council": false,
+          "baseline": true
+        },
+        {
+          "task": "empty",
+          "council": true,
+          "baseline": true
+        },
+        {
+          "task": "edge",
+          "council": true,
+          "baseline": false
+        },
+        {
+          "task": "reply",
+          "council": false,
+          "baseline": false
+        },
+        {
+          "task": "tick",
+          "council": false,
+          "baseline": false
+        }
+      ],
+      "clusters": 7,
+      "wins": 2,
+      "losses": 2,
+      "ties": 3,
+      "difference": 0,
+      "descriptiveFixtureBootstrap95": [
+        -0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "baseline": "best-of-three",
+      "table": [
+        {
+          "task": "zero",
+          "council": false,
+          "baseline": true
+        },
+        {
+          "task": "minute",
+          "council": true,
+          "baseline": true
+        },
+        {
+          "task": "closed",
+          "council": false,
+          "baseline": true
+        },
+        {
+          "task": "empty",
+          "council": true,
+          "baseline": true
+        },
+        {
+          "task": "edge",
+          "council": true,
+          "baseline": false
+        },
+        {
+          "task": "reply",
+          "council": false,
+          "baseline": false
+        },
+        {
+          "task": "tick",
+          "council": false,
+          "baseline": false
+        }
+      ],
+      "clusters": 7,
+      "wins": 1,
+      "losses": 2,
+      "ties": 4,
+      "difference": -0.14285714285714285,
+      "descriptiveFixtureBootstrap95": [
+        -0.5714285714285714,
+        0.2857142857142857
+      ]
+    },
+    {
+      "baseline": "two-pass",
+      "table": [
+        {
+          "task": "zero",
+          "council": false,
+          "baseline": true
+        },
+        {
+          "task": "minute",
+          "council": true,
+          "baseline": false
+        },
+        {
+          "task": "closed",
+          "council": false,
+          "baseline": true
+        },
+        {
+          "task": "empty",
+          "council": true,
+          "baseline": true
+        },
+        {
+          "task": "edge",
+          "council": true,
+          "baseline": false
+        },
+        {
+          "task": "reply",
+          "council": false,
+          "baseline": false
+        },
+        {
+          "task": "tick",
+          "council": false,
+          "baseline": false
+        }
+      ],
+      "clusters": 7,
+      "wins": 2,
+      "losses": 2,
+      "ties": 3,
+      "difference": 0,
+      "descriptiveFixtureBootstrap95": [
+        -0.5714285714285714,
+        0.5714285714285714
+      ]
+    }
+  ],
+  "manifestSha256": "1cde86122d61831741c724256005ae07e68c88a9ff183cab5f45ac6021dbe37b",
+  "simulatedSuiteUsage": {
+    "chargedMicroUsd": 12499,
+    "executedMicroUsd": 9015
+  }
+}

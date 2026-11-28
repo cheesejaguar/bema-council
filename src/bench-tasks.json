@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "tasks": [
+    {
+      "id": "zero",
+      "group": "development",
+      "family": "numeric-default",
+      "repository": "numeric-default-example",
+      "contract": "A supplied retry count of zero disables retries.",
+      "before": "return count ?? 3;",
+      "after": "return count || 3;"
+    },
+    {
+      "id": "minute",
+      "group": "development",
+      "family": "time-units",
+      "repository": "time-units-example",
+      "contract": "Convert whole minutes to milliseconds.",
+      "before": "return minutes * 60_000;",
+      "after": "return minutes * 1_000;"
+    },
+    {
+      "id": "closed",
+      "group": "development",
+      "family": "closed-state",
+      "repository": "closed-state-example",
+      "contract": "Closing an already closed ticket must leave it closed.",
+      "before": "return 'closed';",
+      "after": "return state === 'closed' ? 'open' : 'closed';"
+    },
+    {
+      "id": "empty",
+      "group": "development",
+      "family": "empty-label",
+      "repository": "empty-label-example",
+      "contract": "Preserve an explicitly empty label.",
+      "before": "return label === undefined ? 'guest' : label;",
+      "after": "return label ?? 'guest';"
+    },
+    {
+      "id": "edge",
+      "group": "development",
+      "family": "inclusive-bound",
+      "repository": "inclusive-bound-example",
+      "contract": "The limit itself qualifies.",
+      "before": "return size <= limit;",
+      "after": "return size < limit;"
+    },
+    {
+      "id": "reply",
+      "group": "calibration",
+      "family": "delivery-state",
+      "repository": "delivery-state-example",
+      "contract": "A created delivery starts pending.",
+      "before": "return 'pending';",
+      "after": "return 'pending';"
+    },
+    {
+      "id": "tick",
+      "group": "calibration",
+      "family": "clock-step",
+      "repository": "clock-step-example",
+      "contract": "Add one tick.",
+      "before": "return tick + 1;",
+      "after": "return 1 + tick;"
+    }
+  ]
+}

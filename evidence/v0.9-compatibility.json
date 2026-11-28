@@ -1,0 +1,27 @@
+{
+  "format": "quorum-compatibility",
+  "version": 1,
+  "candidate": "0.9.0-rc.1",
+  "previousArchiveSha256": "b5b425f31371f85aea9cd0f46665e7fe73953e1e41d1e4f72e85362dc6e425ea",
+  "verifiedExitCodes": [
+    0,
+    1,
+    2,
+    3,
+    130
+  ],
+  "journalVersion": 2,
+  "portableVersion": 1,
+  "summaryVersion": 1,
+  "oldReplayByteIdentical": true,
+  "oldExportByteIdentical": true,
+  "repeatedResumeUnchanged": true,
+  "duplicateVerdictsRejected": true,
+  "unknownSchemaRefused": true,
+  "fixtures": [
+    "demo",
+    "diff review",
+    "benchmark",
+    "provider-check"
+  ]
+}

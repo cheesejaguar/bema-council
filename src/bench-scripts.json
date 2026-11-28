@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "scripts": {
+    "zero": {
+      "candidates": [
+        {
+          "id": "zero-count",
+          "line": 1,
+          "excerpt": "return count || 3;",
+          "effect": "Zero is replaced with three retries."
+        }
+      ],
+      "initial": [
+        [
+          "zero-count"
+        ],
+        [],
+        []
+      ],
+      "self": [
+        [],
+        [],
+        []
+      ],
+      "turns": [
+        {
+          "seat": 1,
+          "action": "drop",
+          "id": "zero-count",
+          "reason": "The scripted peer assumes zero means unspecified."
+        }
+      ],
+      "fault": "none"
+    },
+    "minute": {
+      "candidates": [
+        {
+          "id": "unit-scale",
+          "line": 1,
+          "excerpt": "return minutes * 1_000;",
+          "effect": "One minute becomes 1,000 ms instead of 60,000 ms."
+        }
+      ],
+      "initial": [
+        [],
+        [
+          "unit-scale"
+        ],
+        []
+      ],
+      "self": [
+        [],
+        [
+          "-unit-scale"
+        ],
+        []
+      ],
+      "turns": [
+        {
+          "seat": 0,
+          "action": "drop",
+          "id": "unit-scale",
+          "reason": "The scripted speaker assumes seconds."
+        },
+        {
+          "seat": 1,
+          "action": "restore",
+          "id": "unit-scale",
+          "reason": "The input contract says minutes; one minute requires 60,000 ms."
+        }
+      ],
+      "fault": "none"
+    },
+    "closed": {
+      "candidates": [
+        {
+          "id": "reopens",
+          "line": 1,
+          "excerpt": "return state === 'closed' ? 'open' : 'closed';",
+          "effect": "Closing a closed ticket reopens it."
+        },
+        {
+          "id": "loses-owner",
+          "line": 1,
+          "excerpt": "return state === 'closed' ? 'open' : 'closed';",
+          "effect": "Closing a ticket clears its owner."
+        }
+      ],
+      "initial": [
+        [
+          "reopens"
+        ],
+        [],
+        []
+      ],
+      "self": [
+        [],
+        [],
+        []
+      ],
+      "turns": [
+        {
+          "seat": 2,
+          "action": "introduce",
+          "id": "loses-owner",
+          "reason": "The scripted peer infers an owner change without evidence."
+        }
+      ],
+      "fault": "none"
+    },
+    "empty": {
+      "candidates": [],
+      "initial": [
+        [],
+        [],
+        []
+      ],
+      "self": [
+        [],
+        [],
+        []
+      ],
+      "turns": [],
+      "fault": "none"
+    },
+    "edge": {
+      "candidates": [
+        {
+          "id": "excluded",
+          "line": 1,
+          "excerpt": "return size < limit;",
+          "effect": "An item exactly at the limit is excluded."
+        }
+      ],
+      "initial": [
+        [],
+        [],
+        []
+      ],
+      "self": [
+        [],
+        [],
+        []
+      ],
+      "turns": [
+        {
+          "seat": 1,
+          "action": "introduce",
+          "id": "excluded",
+          "reason": "At equality the new comparison is false."
+        }
+      ],
+      "fault": "none"
+    },
+    "reply": {
+      "candidates": [],
+      "initial": [
+        [],
+        [],
+        []
+      ],
+      "self": [
+        [],
+        [],
+        []
+      ],
+      "turns": [],
+      "fault": "malformed"
+    },
+    "tick": {
+      "candidates": [],
+      "initial": [
+        [],
+        [],
+        []
+      ],
+      "self": [
+        [],
+        [],
+        []
+      ],
+      "turns": [],
+      "fault": "timeout"
+    }
+  }
+}

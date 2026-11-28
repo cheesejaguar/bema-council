@@ -1,0 +1,90 @@
+
+80×24 · Lin speaking
+QUORUM  /  offline demo
+Floor  Lin   ·   Turn 2/6
+Objection  Lin → Ada
+───────────────────────────────────────────────────────────────────────────────
+Fixture
+firstOr(items, fallback) { return items[0] || fallback } · firstOr([0], 9)
+returned 9
+
+Question · Ada → Lin
+What happens when the first item is zero?
+
+Proposal
+firstOr.truthy
+
+Ballots
+Ada abstain · Lin objection → Ada · Ren request
+
+Floor · Lin
+Zero is a valid first value. (objection, 0 previous grants, seat 2)
+
+Lin
+Ada, I object
+───────────────────────────────────────────────────────────────────────────────
+Speaking   ·   Ctrl-C to stop
+
+80×24 · before pause
+QUORUM  /  offline demo
+Floor  open   ·   Turn 2/6
+Handoff  → Ren invited
+Objection  Lin → Ada
+───────────────────────────────────────────────────────────────────────────────
+
+Ballots
+Ada abstain · Lin objection → Ada · Ren request
+
+Floor · Lin
+Zero is a valid first value. (objection, 0 previous grants, seat 2)
+
+Lin
+Ada, I object to a truthiness check. It treats zero as missing. Check the
+length explicitly: items.length ? items[0] : fallback. Ren, which examples
+would catch a regression?
+
+Question · Lin → Ren
+Which cases distinguish the corrected proposal?
+
+Proposal
+firstOr.length
+───────────────────────────────────────────────────────────────────────────────
+Enter  next round   q  pause
+PASS · 80×24 PTY · floor, objection, handoffs, pause and printed resume command
+
+36×16 · Lin speaking
+QUORUM  /  offline demo
+Floor  Lin   ·   Turn 2/6
+Objection  Lin → Ada
+───────────────────────────────────
+Ada abstain · Lin objection → Ada ·
+Ren request
+
+Floor · Lin
+Zero is a valid first value.
+(objection, 0 previous grants, seat
+2)
+
+Lin
+Ada, I object
+───────────────────────────────────
+Speaking   ·   Ctrl-C to stop
+
+36×16 · before pause
+QUORUM  /  offline demo
+Floor  open   ·   Turn 2/6
+Handoff  → Ren invited
+Objection  Lin → Ada
+───────────────────────────────────
+Ren, which examples would catch a
+regression?
+
+Question · Lin → Ren
+Which cases distinguish the
+corrected proposal?
+
+Proposal
+firstOr.length
+───────────────────────────────────
+Enter  next round   q  pause
+PASS · 36×16 PTY · floor, objection, handoffs, pause and printed resume command

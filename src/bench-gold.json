@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "answers": {
+    "zero": [
+      {
+        "id": "zero-count",
+        "line": 1,
+        "excerpt": "return count || 3;",
+        "effect": "Zero is replaced with three retries.",
+        "category": "correctness",
+        "severity": "medium"
+      }
+    ],
+    "minute": [
+      {
+        "id": "unit-scale",
+        "line": 1,
+        "excerpt": "return minutes * 1_000;",
+        "effect": "One minute becomes 1,000 ms instead of 60,000 ms.",
+        "category": "correctness",
+        "severity": "high"
+      }
+    ],
+    "closed": [
+      {
+        "id": "reopens",
+        "line": 1,
+        "excerpt": "return state === 'closed' ? 'open' : 'closed';",
+        "effect": "Closing a closed ticket reopens it.",
+        "category": "reliability",
+        "severity": "medium"
+      }
+    ],
+    "empty": [],
+    "edge": [
+      {
+        "id": "excluded",
+        "line": 1,
+        "excerpt": "return size < limit;",
+        "effect": "An item exactly at the limit is excluded.",
+        "category": "correctness",
+        "severity": "low"
+      }
+    ],
+    "reply": [],
+    "tick": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "seed": 41,
+  "model": "fixture-reviewer-v1",
+  "evaluator": "fixture-adjudicator-v1",
+  "caps": {
+    "calls": 7,
+    "tokens": 6000,
+    "microUsd": 16000,
+    "deadlineMs": 1500,
+    "seatTokens": 1650,
+    "finalTokens": 900,
+    "totalMicroUsd": 450000
+  },
+  "latencyViewMs": 100,
+  "prices": {
+    "inputMicroUsd": 1,
+    "outputMicroUsd": 2
+  }
+}

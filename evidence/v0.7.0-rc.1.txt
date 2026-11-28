@@ -1,0 +1,84 @@
+Quorum v0.7.0-rc.1 offline release checks
+Linux 6.18.57 x86_64
+GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)
+v24.22.3
+11.19.1
+PASS  TypeScript noEmit and shell syntax
+✔ forked arms share private outputs, configuration, final adjudicator and source; independent peers cannot inspect other seats (14.23246ms)
+✔ score distinguishes losses, linked rescues, new findings, false adoptions, clean abstention, malformed verdict and timeout (0.473411ms)
+✔ each simulated cap fails closed; charging includes failed calls, evaluator and a full first pass per arm (1.971643ms)
+✔ freeze rejects cross-group repository/family overlap, renamed duplicates, invalid schema and attempts to declare a holdout (11.861577ms)
+✔ installed entry point protocol refuses drift, budget failures, paid flags, and tampered ledgers, scores or measurements (2382.587032ms)
+✔ credential-free demo streams a single floor, grants the fixture and replays to the same transcript (1041.044765ms)
+✔ fixture permission and lifetime turn/call reservations persist across resume (636.302261ms)
+✔ simultaneous writer rejected; finalized records survive a stray partial temp file (753.426448ms)
+✔ priority, invitation, fairness and abstention are independent of ballot order (0.682216ms)
+✔ CLI fails closed on ambiguous live use, invalid models, and invalid budgets (817.481126ms)
+✔ real Pi codecs use selected models, repeat stable prefixes, and preserve reported reads through resume (968.306316ms)
+✔ stable prefixes yield an estimate while a stream without cache observations leaves reported reads unknown (673.558238ms)
+✔ Jev is optional, counted, and restricted to eligible choices; failed ballots never receive the floor (1071.962342ms)
+✔ closing votes bind to an exact proposal and check; abstention, ties and unfinished business defer (6.071625ms)
+✔ all six completion orders yield the same tie winner (0.389275ms)
+✔ timed-out ballots are logged in roster order and a delayed response cannot acquire the floor (189.639798ms)
+✔ expired speech lease rejects late deltas during the next floor grant (717.997801ms)
+✔ saved final ballots finish the decision once without another provider call; replay rejects stale rounds and unsupported versions (1357.64878ms)
+✔ an unapproved fixture check yields no test evidence and no adoption (510.931604ms)
+✔ preview lists fields, exports only approved exact bytes and preserves the objection → replacement → check → verdict chain (2188.997702ms)
+✔ existing and concurrent destinations remain intact; sources refuse linked event files (1002.00057ms)
+✔ unknown/private fields, identifiers, usage and benign markup cannot affect safe bytes or leak through error output (787.610294ms)
+✔ scoped review exports linked observations without repository, excerpt, symbol, path or source fingerprint (1176.059286ms)
+✔ canonical replay refuses unexpected fields, unchecked bytes and broken or cross-topic links even after a fresh checksum (443.269828ms)
+✔ pending funds survive hard exit and reopen, duplicate settlements are idempotent, and over-bounds stop dispatch (148.107208ms)
+✔ physical send requires its durable reservation; hidden retry, wrong route and per-dispatch overrun never reach transport (203.346719ms)
+✔ complete receipts refund only valid billed amounts; partial, absent, malformed and zero observations remain distinct (179.190573ms)
+✔ cancel before dispatch sends nothing; cancel after admission keeps the full bound and late completion cannot credit it (20.711498ms)
+✔ cache observation and spend are independent; conflicting or partial messages retain the ceiling (0.191447ms)
+✔ verifier CLI returns stable counts, including revise, undecided and no verdict (639.810998ms)
+✔ invalid invocation and missing local file return distinct compact JSON (1115.599845ms)
+✔ untrusted files are bounded and verification leaves bytes, mode, timestamp and directory intact (1410.774628ms)
+✔ recomputed checksums cannot legitimize broken references, omitted context or excessive entries (1085.380168ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6158.487316
+test_git_helpers_and_project_entrypoints_never_invoked (__main__.Review.test_git_helpers_and_project_entrypoints_never_invoked) ... ok
+test_malformed_unsupported_and_stale_input (__main__.Review.test_malformed_unsupported_and_stale_input) ... ok
+test_multi_file_scope_and_abstention (__main__.Review.test_multi_file_scope_and_abstention) ... ok
+test_parser_ignores_project_initialization_strings_and_non_numeric_parameters (__main__.Review.test_parser_ignores_project_initialization_strings_and_non_numeric_parameters) ... ok
+test_real_diff_patch_replay_and_index (__main__.Review.test_real_diff_patch_replay_and_index) ... ok
+test_scope_and_output_containment (__main__.Review.test_scope_and_output_containment) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 9.847s
+
+OK
+PASS · installed field preview, checksum approval, exclusive export and standalone replay.
+PASS · clean install, version, demo, replay, catalog, scoped review, proposal and repeat upgrade.
+PASS · old installed v0.6 exporter to upgraded installed v0.7 verifier, exact fixture summary.
+PASS · failed upgrade preserved v0.6.0-rc.1, foreign launcher refused, migration replay identical and resume respected old budget.
+PASS · later numeric RC and stable order, reverse upgrades refused (temporary version fixtures).
+PASS · disposable home empty; registry offline.
+PASS · 80×24 PTY · floor, objection, handoffs, pause and printed resume command
+PASS · 80×24 review PTY · file/line evidence, objection, scoped verdict
+PASS · 36×16 PTY · floor, objection, handoffs, pause and printed resume command
+PASS · 36×16 review PTY · file/line evidence, objection, scoped verdict
+PASS  v0.1.0 archived producer, byte-identical preview/export, socket-denied replay after journal removal
+PASS  v0.1.1 archived producer, byte-identical preview/export, socket-denied replay after journal removal
+PASS  v0.2.0 archived producer, byte-identical preview/export, socket-denied replay after journal removal
+PASS  v0.3.0 archived producer, byte-identical preview/export, socket-denied replay after journal removal
+PASS  v0.4.0 archived producer, byte-identical preview/export, socket-denied replay after journal removal
+PASS  v0.5.0-rc.1 archived producer, byte-identical preview/export, socket-denied replay after journal removal
+PASS  Pi 1.7.0 extension loader, one operator command, zero tools/hooks/shortcuts; all four verification statuses.
+CI expected summary, identical to read-restricted CLI and upgraded exporter/reader:
+{"format":"quorum-verification","version":1,"status":"verified","exitCode":0,"recordVersion":1,"recordSha256":"292c39f86b866e9b494afc6745d38b3bc1a7ab747d5c70944f278a37b3c9d2ee","entries":12,"verdicts":{"adopt":1,"revise":0,"undecided":0}}
+Linux seccomp denied socket creation, connect and io_uring. Node denied all filesystem writes, workers and child processes in the CI verifier and Pi tests. A separate CLI run admitted reads only for trusted source/package, Linux descriptor inspection and a directory containing one file.
+Selected input directory contents, file bytes, inode, mode, size, ctime and mtime unchanged. Isolated HOME empty.
+Pi registered handler ran under the real 1.7.0 extension loader with a UI capture callback; no interactive Pi or provider session.
+@earendil-works/pi-coding-agent 1.7.0 sha512-opRelA1oqV/o+cByICMYU87oiHuICeCkghHMqsZsDwDz9F6qo8HFhoH4J/wZkr6tBeFor7ryOSwEmpZsusYrbA==
+js-tiktoken 1.0.21 sha512-biOj/6M5qdgx5TKjDnFT1ymSpM5tbd3ylwDtrQvFQSu0Z7bBYko2dF+W/aUkXUPuk6IVpRxk/3Q2sHOzGlS36g==
+Offline prefix and spend worksheet: evidence/v0.7-cache-plan.json
+Actual provider requests: 0. Actual spend: USD 0.

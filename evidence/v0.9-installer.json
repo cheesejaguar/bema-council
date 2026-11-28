@@ -1,0 +1,39 @@
+{
+  "format": "quorum-installer-matrix",
+  "version": 1,
+  "target": {
+    "system": "Linux",
+    "kernel": "6.18.57",
+    "arch": "x86_64",
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "bash": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)",
+    "effectiveUid": 1000,
+    "socketCreationDenied": true,
+    "npmCache": "prepopulated, offline",
+    "candidate": "0.9.0-rc.1",
+    "previous": "0.8.0-rc.1",
+    "previousArchiveSha256": "b5b425f31371f85aea9cd0f46665e7fe73953e1e41d1e4f72e85362dc6e425ea",
+    "candidateLockSha256": "cf44250794167bc2f107d02a8216fd87d6d39fbbea0e327e73afa49f6e6e623d",
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "osVersion": "13.7",
+    "filesystem": "ext4",
+    "simulatedVersionAdmission": {
+      "21.9.0": false,
+      "22.18.0": false,
+      "22.19.0": true,
+      "23.0.0": true,
+      "24.22.3": true
+    }
+  },
+  "passed": [
+    "fresh cached install, offline demo, session replay and portable checksum",
+    "PATH order, prefix with spaces and effective-user launcher ownership",
+    "changed and foreign contents refused; active uninstall without cache, sessions retained, reinstall",
+    "real killed installer, stale-lock refusal, inspected quarantine, empty-cache failure and retry",
+    "ordinary archived downgrade refused, launcher, release inventory and session replay preserved",
+    "damaged rollback target refused; verified downgrade, retained upgrade, repeat upgrade, active-only uninstall",
+    "symlink and shared-writable destinations refused; shell profiles and home untouched"
+  ],
+  "cachedFreshInstallThroughDemoMs": 4660
+}

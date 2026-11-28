@@ -1,0 +1,38 @@
+{
+  "format": "quorum-installer-matrix",
+  "version": 1,
+  "target": {
+    "system": "Linux",
+    "kernel": "6.18.57",
+    "arch": "x86_64",
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "bash": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)",
+    "effectiveUid": 1000,
+    "socketCreationDenied": true,
+    "npmCache": "prepopulated, offline",
+    "candidate": "0.8.0-rc.1",
+    "previous": "0.7.0-rc.1",
+    "previousArchiveSha256": "0452ad822f102f76fd71845edca8bd7fb4b10a5d2c6f54e2eb3c572139725924",
+    "candidateLockSha256": "3168ab69fe4fc12e19b313e454bc717f5256a6b665b34475b1767772e82dc399",
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "osVersion": "13.7",
+    "filesystem": "ext4",
+    "simulatedVersionAdmission": {
+      "21.9.0": false,
+      "22.18.0": false,
+      "22.19.0": true,
+      "23.0.0": true,
+      "24.22.3": true
+    }
+  },
+  "passed": [
+    "fresh cached install, offline demo, session replay and portable checksum",
+    "PATH order, prefix with spaces and effective-user launcher ownership",
+    "changed and foreign contents refused; active uninstall without cache, sessions retained, reinstall",
+    "real killed installer, stale-lock refusal, inspected quarantine, empty-cache failure and retry",
+    "damaged rollback target refused; verified downgrade, retained upgrade, repeat upgrade, active-only uninstall",
+    "symlink and shared-writable destinations refused; shell profiles and home untouched"
+  ],
+  "cachedFreshInstallThroughDemoMs": 4009
+}

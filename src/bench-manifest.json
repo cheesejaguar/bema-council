@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "purpose": "synthetic-development-only",
+  "arms": [
+    "council",
+    "independent",
+    "single",
+    "best-of-three",
+    "two-pass"
+  ],
+  "hashes": {
+    "tasks": "2732f762ce7ae66754fe651f1e59491664b6ef353c41ec50ab92e0f64eb300f0",
+    "gold": "354361b1995cbfb5f86277a836395006bea183b8173d994c0f5a84fcb437728b",
+    "scripts": "3f4b4156cf36df7905b939030c7b9fb386aac66e5c210515455162f35c63282a",
+    "settings": "299a668054636fc46ae7ec0307d6c8cdbb295d20c0eaf0434e873401035fc0d2"
+  },
+  "code": {
+    "bench-input.ts": "37551e89daf45c7fb435105728d40897ba90a34bbeb574a837a8d4efc9181e7e",
+    "bench-engine.ts": "f008d9bddd360c9d4ff6355aeac94675133c4d2eaa2821ceddf98c4098cb58fa",
+    "bench-report.ts": "8412815885d498dc5eae859a8b27f418514cb41c37bcfa0f28f2ed718da10195",
+    "benchmark.ts": "35304afaf8d0c2f879cb32ecf892abd6930b760a19cf541043c6f0c209d11ecb"
+  },
+  "taskCount": 7
+}

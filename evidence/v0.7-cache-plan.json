@@ -1,0 +1,18 @@
+{
+  "status": "offline-plan-only",
+  "model": "gpt-4.1-mini",
+  "encoding": "o200k_base",
+  "tokenizer": "js-tiktoken@1.0.21",
+  "prefixSha256": "2fe5fd6a2c83d08dfa0faf12d3c9cf7a506177733633c2592eb96effa4348e4e",
+  "prefixTokens": 1548,
+  "tailTokens": [
+    7,
+    7
+  ],
+  "framingHeadroom": 493,
+  "maxInputIncludingFraming": 2048,
+  "maxOutput": 64,
+  "conditionalMicroUsdPerRequest": 1562,
+  "conditionalMicroUsdTotal": 3124,
+  "providerCalls": 0
+}

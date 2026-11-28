@@ -1,0 +1,206 @@
+{
+  "format": "quorum-decision",
+  "version": 1,
+  "entries": [
+    {
+      "id": "n1",
+      "kind": "topic",
+      "status": "opened",
+      "links": []
+    },
+    {
+      "id": "n2",
+      "kind": "ballot",
+      "status": "recorded",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        }
+      ],
+      "votes": {
+        "adopt": 0,
+        "revise": 0,
+        "abstain": 0,
+        "unrecorded": 3
+      }
+    },
+    {
+      "id": "n3",
+      "kind": "evidence",
+      "status": "fixture-observed",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "kind": "proposal",
+      "status": "recorded",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "kind": "ballot",
+      "status": "recorded",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        }
+      ],
+      "votes": {
+        "adopt": 0,
+        "revise": 0,
+        "abstain": 0,
+        "unrecorded": 3
+      }
+    },
+    {
+      "id": "n6",
+      "kind": "objection",
+      "status": "requested",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        },
+        {
+          "relation": "ballot",
+          "id": "n5"
+        },
+        {
+          "relation": "proposal",
+          "id": "n4"
+        },
+        {
+          "relation": "topic-evidence",
+          "id": "n3"
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "kind": "objection",
+      "status": "floor-granted",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        },
+        {
+          "relation": "request",
+          "id": "n6"
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "kind": "proposal",
+      "status": "recorded",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        },
+        {
+          "relation": "replaces",
+          "id": "n4"
+        },
+        {
+          "relation": "same-turn",
+          "id": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "kind": "ballot",
+      "status": "recorded",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        }
+      ],
+      "votes": {
+        "adopt": 0,
+        "revise": 0,
+        "abstain": 0,
+        "unrecorded": 3
+      }
+    },
+    {
+      "id": "n10",
+      "kind": "check",
+      "status": "passed",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        },
+        {
+          "relation": "proposal",
+          "id": "n8"
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "kind": "ballot",
+      "status": "recorded",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        }
+      ],
+      "votes": {
+        "adopt": 2,
+        "revise": 0,
+        "abstain": 1,
+        "unrecorded": 0
+      }
+    },
+    {
+      "id": "n12",
+      "kind": "verdict",
+      "status": "adopt",
+      "links": [
+        {
+          "relation": "topic",
+          "id": "n1"
+        },
+        {
+          "relation": "ballot",
+          "id": "n11"
+        },
+        {
+          "relation": "proposal",
+          "id": "n8"
+        },
+        {
+          "relation": "decision-check",
+          "id": "n10"
+        },
+        {
+          "relation": "topic-objection",
+          "id": "n6"
+        },
+        {
+          "relation": "topic-evidence",
+          "id": "n3"
+        }
+      ]
+    }
+  ],
+  "sha256": "292c39f86b866e9b494afc6745d38b3bc1a7ab747d5c70944f278a37b3c9d2ee"
+}
