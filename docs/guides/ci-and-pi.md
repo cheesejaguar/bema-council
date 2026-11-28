@@ -54,7 +54,7 @@ Pi passes the rest of the line as a literal path relative to its current working
 
 The release check loads the extension using Pi 1.7.0's real extension loader and invokes its registered command with an observed UI callback. It checks all four statuses, zero model tools and zero hooks under blocked network and denied Node filesystem writes. This covers the extension boundary. An interactive Pi session, a model and a provider are outside that test. [Pi 1.7 extension API](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/extensions.md)
 
-To repeat the loader check on Linux, point `PI_HOST` at a local copy of the 1.7.0 npm package with its dependencies installed. Run from the checkout with Node 24 and libseccomp available. The extension and record must both be readable. The test disables Pi’s TypeScript disk cache and gives the Node process read permissions only. The [release receipt](evidence/v0.7.0-rc.1.txt) records the tested package integrity.
+To repeat the loader check on Linux, point `PI_HOST` at a local copy of the 1.7.0 npm package with its dependencies installed. Run from the checkout with Node 24 and libseccomp available. The extension and record must both be readable. The test disables Pi’s TypeScript disk cache and gives the Node process read permissions only. The [release receipt](../../evidence/v0.7.0-rc.1.txt) records the tested package integrity.
 
 ```bash
 env -i PATH="$PATH" JITI_FS_CACHE=0 python3 test/record-no-network.py \
@@ -65,4 +65,4 @@ env -i PATH="$PATH" JITI_FS_CACHE=0 python3 test/record-no-network.py \
 
 ## Installer qualification
 
-The [v0.8 prerelease packet](PACKAGING.md) lists measured targets, simulated runtime boundaries and outstanding native beta gates.
+The [v0.8 prerelease packet](../releases/packaging.md) lists measured targets, simulated runtime boundaries and outstanding native beta gates.

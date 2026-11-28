@@ -25,13 +25,13 @@
 
 - Added an on-demand field preview and explicit, checksum-bound local export of a structured decision record. Export creates one new private JSON file and leaves the journal intact.
 - Standalone replay verifies the checksum, finite field schema and linked objections, proposals, evidence, checks, ballots and verdicts. Old journals without a verdict retain that distinction.
-- Verified disclosure boundaries with synthetic canaries and replayed logs produced by six archived versions with sockets denied. The v0.5 provider qualification gate remains open. [Walkthrough](DECISION-RECORD.md)
+- Verified disclosure boundaries with synthetic canaries and replayed logs produced by six archived versions with sockets denied. The v0.5 provider qualification gate remains open. [Walkthrough](../guides/decision-records.md)
 
 ## 0.5.0-rc.1 · 2026-11-28
 
 - Added a no-key Pi provider check with durable run and physical-dispatch spend caps, pinned mock routing, conservative settlement, and a separate cache receipt. Unqualified live routes fail closed. Historical sessions remain replayable.
 - Added crash/restart, duplicate settlement, cancellation, truncated stream, usage anomaly, hidden retry and route/prefix regressions. The installer recognizes and orders release candidates.
-- The candidate has been exercised with synthetic streams only. A separately authorized capped live smoke remains the final v0.5 gate. [RC contract](PROVIDER-RC.md)
+- The candidate has been exercised with synthetic streams only. A separately authorized capped live smoke remains the final v0.5 gate. [RC contract](provider-verification.md)
 
 ## 0.4.0 · 2026-11-28
 

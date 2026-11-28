@@ -48,7 +48,7 @@ On another native target, use its local cache path and an independently isolated
 
 | Native target or condition | Evidence |
 | --- | --- |
-| Debian 13.7, Linux 6.18.57 x86_64, ext4, UID 1000 | Executed with Bash 5.2.37, Node 24.22.3, npm 11.19.1, a populated local npm cache and denied sockets. See the [machine-readable row](evidence/v0.8-installer-linux.json). The empty-cache failure and cache-free uninstall are separate cases. |
+| Debian 13.7, Linux 6.18.57 x86_64, ext4, UID 1000 | Executed with Bash 5.2.37, Node 24.22.3, npm 11.19.1, a populated local npm cache and denied sockets. See the [machine-readable row](../../evidence/v0.8-installer-linux.json). The empty-cache failure and cache-free uninstall are separate cases. |
 | Node 22.19.0 minimum | Tested the admission function with version strings below, at and above the boundary. The local machine had Node 24.22.3. Execution on native 22.19.0 is open. |
 | Linux ARM64 | Needs the same native lifecycle and crash tests on an identified distribution and filesystem. |
 | macOS Intel and Apple Silicon | Both need native execution, including system Bash/BSD utilities, filesystem permissions, hard links and directory sync. |
@@ -59,7 +59,7 @@ On another native target, use its local cache path and an independently isolated
 
 The source tarball is generated from a local annotated Git tag. It excludes dependency caches, installed node_modules, journals and local test scratch. The installer copies source and locked package manifests into the prefix, stages npm dependencies with lifecycle scripts disabled and checks the packaged model catalog offline. The candidate saves a mode-0600 package inventory containing relative file names, metadata, link destinations and SHA-256 digests. It verifies ownership and rejects group- or world-writable regular package files and managed directories. Use a trusted single-user prefix. A party with the same account can replace files and receipts.
 
-The demo writes private events under the selected session root. Replay reads the selected journal. The portable decision verifier accepts a single local file. Export requires preview and an explicit matching digest. Only synthetic records and fixtures are used in these release checks. Live provider validation still requires separate authorization. [Decision record](DECISION-RECORD.md) · [Verifier interface](WORKFLOWS.md) · [Provider contract](PROVIDER-RC.md)
+The demo writes private events under the selected session root. Replay reads the selected journal. The portable decision verifier accepts a single local file. Export requires preview and an explicit matching digest. Only synthetic records and fixtures are used in these release checks. Live provider validation still requires separate authorization. [Decision record](../guides/decision-records.md) · [Verifier interface](../guides/ci-and-pi.md) · [Provider contract](provider-verification.md)
 
 All 88 non-development entries in the lockfile declare a license. The counts are 38 MIT, 37 Apache-2.0, 11 BSD-3-Clause, one Unlicense and one 0BSD. This inventory is derived from local lockfile metadata. The project manifest has no license declaration and the source root has no project license file. The project's license decision and dependency notice/redistribution review remain open before public distribution.
 

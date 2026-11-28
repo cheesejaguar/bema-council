@@ -45,8 +45,8 @@ The reader accepts the canonical schema and checksum, verifies backward referenc
 
 Preview accepts a read-only snapshot of up to 8,192 journal events, with a 512 KiB per-event limit and 16 MiB total. The portable file is limited to 4 MiB and 4,096 entries. Source events must be regular single-link files. The standalone reader likewise accepts a regular single-link file. A paused session or an older session without a recorded verdict is reported accordingly.
 
-The compatibility gate ran the actual archived v0.1.0, v0.1.1, v0.2.0, v0.3.0, v0.4.0 and v0.5.0-rc.1 demo producers. It compared preview and export byte for byte, removed each private journal, and replayed the portable file with Linux socket creation and connection blocked. [Compatibility receipts](evidence/v0.6.0-rc.1-compat.txt)
+The compatibility gate ran the actual archived v0.1.0, v0.1.1, v0.2.0, v0.3.0, v0.4.0 and v0.5.0-rc.1 demo producers. It compared preview and export byte for byte, removed each private journal, and replayed the portable file with Linux socket creation and connection blocked. [Compatibility receipts](../../evidence/v0.6.0-rc.1-compat.txt)
 
 ## Verify from CI or Pi
 
-The [v0.7 verification workflow](WORKFLOWS.md) reads an already-exported file and emits a versioned JSON summary of its checksum and verdict counts. It includes one offline CI fixture and one operator-invoked Pi command.
+The [v0.7 verification workflow](ci-and-pi.md) reads an already-exported file and emits a versioned JSON summary of its checksum and verdict counts. It includes one offline CI fixture and one operator-invoked Pi command.

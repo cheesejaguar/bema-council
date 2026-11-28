@@ -1,6 +1,6 @@
 # v0.4 design • Does peer review improve the verdict?
 
-The v0.4.0 [offline harness and reproduction guide](BENCHMARK-RUN.md) implement the development side of this protocol. The following design also governs a future authorized blind evaluation. The v0.3 fixture establishes that the review, objection, check and replay paths work. No holdout has been collected or frozen, no model evaluation has run, and no provider spend is authorized.
+The v0.4.0 [offline harness and reproduction guide](running.md) implement the development side of this protocol. The following design also governs a future authorized blind evaluation. The v0.3 fixture establishes that the review, objection, check and replay paths work. No holdout has been collected or frozen, no model evaluation has run, and no provider spend is authorized.
 
 ## Tasks and answer key
 
