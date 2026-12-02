@@ -54,6 +54,35 @@ test('credential-free demo streams a single floor, grants the fixture and replay
   );
   assert.deepEqual(es, readLog(dir));
 });
+test('journal projection requires known handoff and question recipients', (t) => {
+  const root = temp(t);
+  const proc = run(['demo', '--root', root]);
+  assert.equal(proc.status, 0, proc.stderr);
+  const events = readLog(session(root));
+  const handoff = events.find((event) => event.type === 'yield' && event.to);
+  assert.ok(handoff);
+  assert.doesNotThrow(() => project(events));
+
+  function withRecipient(changes: Record<string, unknown>) {
+    return JSON.parse(
+      JSON.stringify(
+        events.map((event) => (event === handoff ? { ...event, ...changes } : event)),
+      ),
+    );
+  }
+
+  assert.throws(
+    () => project(withRecipient({ to: 'Guest' })),
+    /Invalid yield recipient/,
+  );
+  assert.throws(
+    () => project(withRecipient({
+      question: { to: 'Guest', text: 'Can you review this?' },
+    })),
+    /Invalid yield recipient/,
+  );
+});
+
 test('fixture permission and lifetime turn/call reservations persist across resume', (t) => {
   const root = temp(t);
   assert.equal(run(['demo', '--root', root, '--turns', '1']).status, 0);
