@@ -185,14 +185,14 @@ export class CouncilView {
       case 'idle':
         if (e.verdict) this.decision = clean(formatVerdict(e.verdict));
         this.floor = null;
-        this.stage = e.reason;
-        this.lastReason = e.reason;
+        this.stage = clean(e.reason);
+        this.lastReason = this.stage;
         break;
       case 'interrupted':
         this.floor = null;
         this.current = undefined;
-        this.stage = e.reason;
-        this.lastReason = e.reason;
+        this.stage = clean(e.reason);
+        this.lastReason = this.stage;
         break;
     }
     this.queue();

@@ -356,6 +356,11 @@ export function project(events: Event[]) {
         break;
       case 'yield':
         if (floor !== e.seat) throw Error('Yield outside floor grant.');
+        if (
+          (e.to != null && !isSeat(e.to)) ||
+          (e.question != null && !isSeat(e.question.to))
+        )
+          throw Error('Invalid yield recipient.');
         publish({ seq: e.seq, text: e.seat + ': ' + speech });
         floor = null;
         invited = e.to ?? e.question?.to ?? null;
